@@ -73,7 +73,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "New Year\u2019s Eve Eve Masquerade Ball",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "New Year\u2019s Eve Eve Masquerade Ball at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -128,7 +128,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "New Years Eve Masquerade Ball",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "New Years Eve Masquerade Ball at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -249,7 +249,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Queens of the Scene",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Queens of the Scene at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -282,7 +282,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Liberty Lounge",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Liberty Lounge at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -326,7 +326,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Afternoon Tease",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Afternoon Tease at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -359,7 +359,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dangerous Curves &#8211; Pyjama Party",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dangerous Curves &#8211; Pyjama Party at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -458,7 +458,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Swingo Bingo",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Swingo Bingo at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -535,7 +535,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Temptation",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Temptation at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -590,7 +590,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "LEGEND: A Night of Motown Glamour",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "LEGEND: A Night of Motown Glamour at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -656,7 +656,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Embargo",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Embargo at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -685,11 +685,22 @@
     "d": "2027-01-29",
     "m": "jan",
     "day": "Friday 29 January 2027",
+    "club": "Club Play",
+    "city": "Blackpool",
+    "cls": "clubplay",
+    "event": "REOPENING FREE PLAY FRI 29th Jan 2027 COUPLES, LADIES,TGIRLS",
+    "url": "https://clubplay.net/events/club-play-reopening-free-play-fri-29th-jan-2027-couples-ladiestgirls-free-entry-licensed-bar-%f0%9f%8c%9f/",
+    "desc": "REOPENING FREE PLAY FRI 29th Jan 2027 COUPLES, LADIES,TGIRLS at Club Play, Blackpool. Visit the website for full details and booking."
+  },
+  {
+    "d": "2027-01-29",
+    "m": "jan",
+    "day": "Friday 29 January 2027",
     "club": "Liberty Elite",
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dark Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dark Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -724,6 +735,17 @@
     "event": "INTRODUCING CONTENT & COCKTAILS AT THE MIRAGE",
     "url": "https://themiragelincoln.co.uk/events",
     "desc": "INTRODUCING CONTENT & COCKTAILS AT THE MIRAGE at The Mirage, Lincoln. Visit the website for full details and booking."
+  },
+  {
+    "d": "2027-01-30",
+    "m": "jan",
+    "day": "Saturday 30 January 2027",
+    "club": "Club Play",
+    "city": "Blackpool",
+    "cls": "clubplay",
+    "event": "L GLITZ & GLAMOUR RED CARPET EVEN CLUB PLAY REOPENING SAT 30th JAN 2027 FREE",
+    "url": "https://clubplay.net/events/l%e2%9c%a8%ef%b8%8f-glitz-glamour-%e2%9c%a8%ef%b8%8f-red-carpet-even-club-play-reopening-sat-30th-jan-2027-free-licensed-bar/",
+    "desc": "L GLITZ & GLAMOUR RED CARPET EVEN CLUB PLAY REOPENING SAT 30th JAN 2027 FREE at Club Play, Blackpool. Visit the website for full details and booking."
   },
   {
     "d": "2027-01-30",
@@ -766,7 +788,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Insatiable Desires &#8211; THE INSATIABLE BALL",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Insatiable Desires &#8211; THE INSATIABLE BALL at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -832,7 +854,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Be You",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Be You at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -909,7 +931,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "GLOW",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "GLOW at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -964,7 +986,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Embargo DECADE-NCE",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Embargo DECADE-NCE at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -986,7 +1008,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "The Hot Wife Club",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "The Hot Wife Club at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1019,7 +1041,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Valentines",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Valentines at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1052,7 +1074,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "The CMnf Organisation",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "The CMnf Organisation at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1074,7 +1096,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Midweek Mischief",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Midweek Mischief at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1096,7 +1118,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Kinky Curves",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Kinky Curves at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1129,7 +1151,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Secret House &#8211; HOUSE OF OPULENCE",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Secret House &#8211; HOUSE OF OPULENCE at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1151,7 +1173,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Cuckold Couples &#038; Bulls",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Cuckold Couples &#038; Bulls at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1184,7 +1206,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dark Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dark Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1228,7 +1250,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Ultimate Kinks &#8211; Naughty but Sweet",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Ultimate Kinks &#8211; Naughty but Sweet at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1261,7 +1283,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Queens of the Scene",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Queens of the Scene at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1294,7 +1316,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Passion Casino",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Passion Casino at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1316,7 +1338,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "LiberateD &#8211; Glow Hard or Go Home",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "LiberateD &#8211; Glow Hard or Go Home at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1327,7 +1349,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Alternative Affair",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Alternative Affair at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1338,7 +1360,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Afternoon Tease",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Afternoon Tease at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1349,7 +1371,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dangerous Curves &#8211; DC&#8217;s 8th birthday 80&#8217;s Bash",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dangerous Curves &#8211; DC&#8217;s 8th birthday 80&#8217;s Bash at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1371,7 +1393,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Insatiable Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Insatiable Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1382,7 +1404,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Embargo",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Embargo at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1393,7 +1415,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dark Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dark Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1415,7 +1437,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Ladies Night",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Ladies Night at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1426,7 +1448,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Be You",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Be You at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1459,7 +1481,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Swingo Bingo",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Swingo Bingo at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1470,7 +1492,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Embargo Black &#038; White",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Embargo Black &#038; White at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1481,7 +1503,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "The Hot Wife Club",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "The Hot Wife Club at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1492,7 +1514,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Bunny Night",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Bunny Night at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1514,7 +1536,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Kinky Curves",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Kinky Curves at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1525,7 +1547,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Secret House",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Secret House at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1536,7 +1558,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Midweek Mischief",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Midweek Mischief at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1547,7 +1569,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Temptation",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Temptation at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1569,7 +1591,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Liberty Lounge",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Liberty Lounge at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1580,7 +1602,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Dark Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Dark Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1613,7 +1635,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Queens of the Scene",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Queens of the Scene at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1635,7 +1657,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Insatiable Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Insatiable Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1668,7 +1690,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Cuckold Couples &#038; Bulls",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Cuckold Couples &#038; Bulls at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1701,7 +1723,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Queens of the Scene",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Queens of the Scene at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
@@ -1723,7 +1745,7 @@
     "city": "Midlands",
     "cls": "liberty",
     "event": "Insatiable Desires",
-    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-22",
+    "url": "https://libertyelite.co.uk/events/list/?tribe-bar-date=2026-12-23",
     "desc": "Insatiable Desires at Liberty Elite, Midlands. Visit the website for full details and booking."
   },
   {
